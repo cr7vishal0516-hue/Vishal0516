@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>R.vishal | Student Portfolio</title>
+  <style>
+    /* ===== Global Styling ===== */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #f4f4f9; color: #333; }
+    header { background: #6200ea; color: #fff; padding: 20px; text-align: center; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    section { padding: 50px; text-align: center; }
+    
+    /* ===== About Section ===== */
+    #about img {
+      width: 150px; height: 150px; border-radius: 50%;
+      border: 3px solid #6200ea; margin-bottom: 15px;
+    }
+    #about h2 { margin: 10px 0; }
+    
+    /* ===== Skills ===== */
+    #skills ul { list-style: none; margin-top: 20px; }
+    #skills li {
+      display: inline-block; margin: 10px; padding: 10px 20px;
+      background: #6200ea; color: white; border-radius: 20px;
+    }
+    
+    /* ===== Projects ===== */
+    .project {
+      border: 1px solid #ccc; border-radius: 10px;
+      padding: 20px; margin: 20px auto; max-width: 500px;
+      background: #fff; box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    
+    /* ===== Contact ===== */
+    #contact a { color: #6200ea; text-decoration: none; }
+    #contact a:hover { text-decoration: underline; }
+    
+    /* ===== Footer ===== */
+    footer { background: #333; color: white; text-align: center; padding: 15px; margin-top: 30px; }
+    
+    /* ===== Animation ===== */
+    .fade-in { opacity: 0; transform: translateY(20px); transition: all 1s; }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body>
+  <!-- ===== Header ===== -->
+  <header>
+    <h1>R. Vishal</h1>
+    <p>Student |Programming&ProblemSolving </p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ===== About ===== -->
+  <section id="about" class="fade-in">
+    <img src="  https://i.postimg.cc/CMJwsQS6/IMG-20250825-203641.jpg" alt="R.vishal">
+    <h2>About Me</h2>
+    <p>Hello! I am <b>R. Vishal</b>, A  Solving problems is a fundamental skill in programming. Since programming languages come and go, what helps senior programmers evolve and adapt is the underlying problem solving skills. Or at least that’s what I think...  
+       I enjoy building creative projects and exploring new skills.</p>
+  </section>
+
+  <!-- ===== Skills ===== -->
+  <section id="skills" class="fade-in">
+    <h2>My Skills</h2>
+    <ul>
+      <li>HTML & CSS</li>
+      <li>JavaScript</li>
+      <li>Python</li>
+      <li>C Programming</li>
+      <li>Problem Solving</li>
+    </ul>
+  </section>
+
+  <!-- ===== Projects ===== -->
+  <section id="projects" class="fade-in">
+    <h2>My Projects</h2>
+<img
+scr="https://i.postimg.cc/cCMHZxnR/images.jpg"
+alt= " "height =" 150" weight="150">
+<img scr="https://i.postimg.cc/cCMHZxnR/images.jpg"
+alt=" "height=" 150" weight="150"
+    <div class="project"
+      <a href="#">View Project</a>
+    </div>
+    <div class="project">
+      <h3>Student Management System</h3>
+      <p>A simple project to manage student records using Python.</p>
+      <a href="#">View Project</a>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact" class="fade-in">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto: cr7vishal0516@gmail.com">cr7vishal0516@gmail.com</a></p>
+    <p>LinkedIn: <a href="#">linkedin.com/in/R.vishal</a></p>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <p>© 2025 R. Vishal | All Rights Reserved</p>
+  </footer>
+
+  <!-- ===== JavaScript for Animation ===== -->
+  <script>
+    const sections = document.querySelectorAll('.fade-in');
+    window.addEventListener('scroll', () => {
+      sections.forEach(sec => {
+        const position = sec.getBoundingClientRect().top;
+        if(position < window.innerHeight - 100) {
+          sec.classList.add('visible');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
